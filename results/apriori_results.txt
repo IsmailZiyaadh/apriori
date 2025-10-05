@@ -1,0 +1,60 @@
+
+Frequent 1-itemsets:
+{'rolls/buns'}: support = 0.21
+{'newspapers'}: support = 0.10
+{'bottled beer'}: support = 0.10
+{'pork'}: support = 0.09
+{'shopping bags'}: support = 0.12
+{'soda'}: support = 0.23
+{'chips'}: support = 0.12
+{'tropical fruit'}: support = 0.14
+{'margarine'}: support = 0.11
+{'domestic eggs'}: support = 0.14
+{'citrus fruit'}: support = 0.12
+{'whipped/sour cream'}: support = 0.09
+{'curd'}: support = 0.14
+{'bottled water'}: support = 0.22
+{'sausage'}: support = 0.25
+{'whole milk'}: support = 0.20
+{'cheese'}: support = 0.12
+{'pip fruit'}: support = 0.10
+{'yogurt'}: support = 0.24
+{'pastry'}: support = 0.14
+{'coffee'}: support = 0.12
+{'fruit/vegetable juice'}: support = 0.24
+{'butter'}: support = 0.14
+{'brown bread'}: support = 0.12
+{'white bread'}: support = 0.10
+{'canned beer'}: support = 0.09
+{'root vegetables'}: support = 0.10
+{'chicken'}: support = 0.14
+{'frozen vegetables'}: support = 0.15
+{'ham'}: support = 0.10
+{'beef'}: support = 0.09
+
+Frequent 2-itemsets:
+{'rolls/buns', 'soda'}: support = 0.07
+{'chips', 'soda'}: support = 0.12
+{'soda', 'domestic eggs'}: support = 0.05
+{'yogurt', 'whole milk'}: support = 0.15
+{'coffee', 'fruit/vegetable juice'}: support = 0.05
+{'butter', 'fruit/vegetable juice'}: support = 0.05
+{'rolls/buns', 'sausage'}: support = 0.14
+{'brown bread', 'sausage'}: support = 0.05
+{'bottled water', 'fruit/vegetable juice'}: support = 0.14
+{'sausage', 'fruit/vegetable juice'}: support = 0.06
+{'fruit/vegetable juice', 'domestic eggs'}: support = 0.05
+{'frozen vegetables', 'yogurt'}: support = 0.05
+{'sausage', 'soda'}: support = 0.05
+
+Association Rules:
+{'chips'} => {'soda'} (confidence = 1.00), lift=4.26
+{'yogurt'} => {'whole milk'} (confidence = 0.61), lift=2.99
+{'whole milk'} => {'yogurt'} (confidence = 0.73), lift=2.99
+{'rolls/buns'} => {'sausage'} (confidence = 0.63), lift=2.51
+{'sausage'} => {'rolls/buns'} (confidence = 0.54), lift=2.51
+{'bottled water'} => {'fruit/vegetable juice'} (confidence = 0.61), lift=2.56
+{'fruit/vegetable juice'} => {'bottled water'} (confidence = 0.56), lift=2.56
+Number of transactions: 200
+
+Itemset level sizes: [31, 13]
